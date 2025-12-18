@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en-XK">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta property="og:title" content="AI Executive Workshop" />
+        <meta property="og:description" content ="Become a Front-End Developer with AI skills through a practical, live program focused on real projects and job-ready skills."/>
+        <meta property="og:image" content="images/send-page.png" />
+        <meta property="og:image:width" content="200">
+        <meta property="og:image:height" content="150">
+        <meta property="og:url"content="https://creativehubkos.com/frontend-course" />
+
+        <meta name="keywords" content="">
+
+        <link rel="alternate" hreflang="mk-MK" href="https://creativehub.mk/frontend-course">
+        <link rel="alternate" hreflang="en-MK" href="https://creativehub.mk/en/frontend-course">
+        <link rel="alternate" hreflang="en-XK" href="https://creativehubkos.com/frontend-course">
+        <link rel="alternate" hreflang="x-default" href="https://creativehub.mk/en/frontend-course">
+
+        <title>Front-End Course | Creative Hub Kosovo</title>
+        <meta name="description" content="Become a Front-End Developer with AI skills through a practical, live program focused on real projects and job-ready skills.">
+    
+        <link rel="stylesheet" href="styles/style.css">
+        <link rel="stylesheet" href="styles/style-mobile.css">
+        <link rel="stylesheet" href="styles/fonts.css">
+        
+        <link rel="shortcut icon" href="images/favicon.webp" type="images/x-icon">
+        
+        <link rel="stylesheet" href="styles/bootstrap.min.css">
+    
+    </head>
+
+    <body class="manrope-regular">
+
+
+        <!-- SIGN UP MODAL -->
+        <div class="modal fade" id="signUpModal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <p>Modal form</p>
+                </div>
+            </div>
+        </div>
+        
+        <header>
+           
+            <div class="spots">
+                <div>
+                    Successful careers <span class="bolded-text">made possible.</span>
+                </div>
+
+                <div class="hstack gap-2">
+                    <img src="images/phone.svg" alt="phone">
+                    <a href="tel:+38349334437">+383 49 334 437</a>
+                </div>
+            </div>
+
+            <!-- Navbar -->
+            <nav id="nav" class="nav">
+                <div class="navbar navbar-expand-md">
+                    <div class="container-fluid">
+                        <a href="https://creativehubkos.com" class="navbar-brand">
+                            <img src="images/header-logo.png" alt="logo">
+                        </a>
+                        
+                        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+    
+                        <div class="navbar-collapse collapse " id="navMenu">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Academies</a>
+    
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="https://creativehubkos.com/digital-marketing/" class="dropdown-item">Digital Marketing + AI</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/hr/" class="dropdown-item">Human Resources + AI</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/front-end/" class="dropdown-item">Front-End + AI</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/data-science/" class="dropdown-item">Data Science & Analytics</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/project-management/" class="dropdown-item">AI-Powered Project Management</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/ai-business/" class="dropdown-item">AI for Business</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/full-stack/" class="dropdown-item">FullStack Development + AI</a>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Courses</a>
+    
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="https://creativehubkos.com/frontend-course/" class="dropdown-item">Front-End Course</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/react-course/" class="dropdown-item">React Course</a>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Summer Programs</a>
+    
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="https://creativehubkos.com/business-analytics-course/" class="dropdown-item">US Certified Business Analytics Course</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/recruitment-course/" class="dropdown-item">US Certified  Recruitment Course</a>
+                                        </li>
+                                    </ul>
+                                </li>
+    
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Career</a>
+    
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="https://creativehubkos.com/blog/" class="dropdown-item">Blog</a>
+                                        </li>
+                                        <li>
+                                            <a href="http://hiring.creativehubkos.com" class="dropdown-item">Hiring Platform</a>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">AI Conference</a>
+    
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="https://creativehubkos.com/ai-conference/" class="nav-link">Expand to US + AI Conference</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/ai-executive-workshop/" class="nav-link">AI Executive Workshop</a>
+                                        </li>
+                                    </ul>
+                                </li>
+    
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campuses</a>
+    
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="https://creativehubkos.com" class="dropdown-item">Kosovo</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehub.mk" class="dropdown-item">Macedonia</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubmiami.com" class="dropdown-item">Miami</a>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Tech</a>
+    
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="https://creativehubkos.com/tech-job/" class="nav-link">Tech Job Fair</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://creativehubkos.com/tech-community/" class="nav-link">Tech Community</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+        </header>
+
+        <main>
+            <!-- HERO -->
+            <section id="hero">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 col-md-6">
+                            <div class="left-side">
+                                <div class="badge hstack gap-2">
+                                    <img src="images/hero-blue-dot.svg" alt="blue-dot">
+                                    <span>US Certified Program</span>
+                                </div>
+
+                                <h1>
+                                    Front-End Development <span>+ AI Course</span>
+                                </h1>
+
+                                <h5>HTML • CSS • JavaScript • GitHub • AI• UX UI AI Tools</h5>
+
+                                <p>
+                                    Become a Front-End Developer with AI skills through a practical, 
+                                    live program focused on real projects and job-ready skills.
+                                </p>
+
+                                <a href="#signUp" class="hstack gap-2">
+                                    <img src="images/hero-rocket-icon.svg" alt="rocket-icon">
+                                    <span>Sign Up Now — Only 5 Spots Available</span>
+                                </a>
+
+                                <div class="start-date hstack gap-2">
+                                    <img src="images/hero-calendar-icon.svg" alt="calendar-icon">
+                                    <span>Start Date: January 6, 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <div class="right-side">
+                                <img src="images/hero-img.png" alt="hero-img" class="d-none d-md-block">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CAREERS -->
+            <section id="careers">
+                <p>Successful careers made possible.</p>
+            </section> 
+
+            <!-- PROGRAM OVERVIEW -->
+            <section id="programOverview">
+                <div class="container">
+                    <div class="intro">
+                        <h2>Program Overview</h2>
+                        <p>
+                            A beginner-friendly, hands-on program designed to prepare you for modern front-end roles with AI integration.
+                        </p>
+                    </div>
+
+                    <div class="blue-box">
+                        <div class="row">
+                            <div class="col-12 col-md-6">
+                                <h4>What You'll Learn</h4>
+
+                                <div class="details-container">
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Build responsive websites from scratch</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Add interactivity with JavaScript</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Collaborate using GitHub</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Enhance projects with AI tools</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Create portfolio-ready projects</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 mt-3 mt-md-0">
+                                <h4>Program Highlights</h4>
+
+                                <div class="details-container">
+                                    <div class="hstack gap-2">
+                                        <img src="images/star-icon.svg" alt="star-icon">
+                                        <p>No prior experience required</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/star-icon.svg" alt="star-icon">
+                                        <p>Live, instructor-led sessions</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/star-icon.svg" alt="star-icon">
+                                        <p>Hands-on practical approach</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/star-icon.svg" alt="star-icon">
+                                        <p>Real-world projects</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/star-icon.svg" alt="star-icon">
+                                        <p>US Certificate</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- PROGRAM MODULES -->
+            <section id="programModules">
+                <div class="container">
+                    <div class="intro">
+                        <h2>Program Modules & Hours</h2>
+                        <p>
+                            Total Program Duration: <span>94 Hours</span>
+                        </p>
+                    </div>
+
+                    <div class="row g-4">
+                        <div class="col-12 col-md-4">
+                            <div class="card orange-card">
+                                <img src="images/modules-html-icon.png" alt="html-icon">
+
+                                <h4>HTML & CSS</h4>
+                                <h6>40 Hours</h6>
+                                <p>Website structure, styling, layouts, and responsive design.</p>
+
+                                <div class="details-container">
+                                    <div class="hstack gap-2">
+                                        <img src="images/modues-orange-dot.svg" alt="orange-dot">
+                                        <span>Semantic HTML5</span>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/modues-orange-dot.svg" alt="orange-dot">
+                                        <span>CSS Flexbox & Grid</span>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/modues-orange-dot.svg" alt="orange-dot">
+                                        <span>Responsive Design</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <div class="card yellow-card">
+                                <img src="images/modules-js-icon.png" alt="js-icon">
+
+                                <h4>JavaScript</h4>
+                                <h6>50 Hours</h6>
+                                <p>Logic, interactivity, DOM manipulation, APIs, and modern JavaScript features.</p>
+
+                                <div class="details-container">
+                                    <div class="hstack gap-2">
+                                        <img src="images/modules-yellow-dot.svg" alt="yellow-dot">
+                                        <span>ES6+ Features</span>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/modules-yellow-dot.svg" alt="yellow-dot">
+                                        <span>DOM Manipulation</span>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/modules-yellow-dot.svg" alt="yellow-dot">
+                                        <span>API Integration</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <div class="card purple-card">
+                                <img src="images/modules-ai-icon.png" alt="ai-icon">
+
+                                <h4>UX/UI + AI</h4>
+                                <h6>4 Hours</h6>
+                                <p>UX fundamentals, UI structure, and AI tools for faster design and prototyping.</p>
+
+                                <div class="bonus-module">BONUS MODULE</div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="blue-box hstack gap-2">
+                                <img src="images/modules-git-hub-icon.svg" alt="git-hub-icon">
+                                <span>AI integration, Git, and GitHub are embedded throughout the program.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- REAL PROJECTS -->
+            <section id="realProjects">
+                <div class="container">
+                    <div class="intro">
+                        <h2>Real Projects</h2>
+                        <p>
+                            Build 2 portfolio-ready projects you can showcase to employers
+                        </p>
+                    </div>
+
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <div class="card blue-card">
+                                <div class="hstack gap-2">
+                                    <img src="images/real-projects-icon-1.png" alt="icon-1">
+
+                                    <div class="vstack">
+                                        <span class="project-1-text">PROJECT 1</span>
+                                        <h6>Responsive Front-End Website</h6>
+                                    </div>
+                                </div>
+
+                                <p>
+                                    Build a fully responsive website from scratch using HTML, CSS, 
+                                    and JavaScript. Learn modern layout techniques and best practices.
+                                </p>
+
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge html-badge">HTML</span>
+                                    <span class="badge css-badge">CSS</span>
+                                    <span class="badge js-badge">JavaScript</span>
+                                </div>
+
+                                <div class="hstack gap-2 portfolio">
+                                    <img src="images/green-checkmark-fill.svg" alt="green-checkmark-fill">
+                                    <span>Portfolio Ready</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <div class="card purple-card">
+                                <div class="hstack gap-2">
+                                    <img src="images/real-projects-icon-2.png" alt="icon-2">
+
+                                    <div class="vstack">
+                                        <span class="project-2-text">PROJECT 2</span>
+                                        <h6>AI-Powered Dynamic Landing Page</h6>
+                                    </div>
+                                </div>
+
+                                <p>
+                                    Create an interactive landing page powered by UX Pilot AI (UX Pilot/GPT-4). 
+                                    Integrate AI APIs and build dynamic user experiences.
+                                </p>
+
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge js-badge">JavaScript</span>
+                                    <span class="badge ux-pilot-ai-badge">UX Pilot AI</span>
+                                    <span class="badge ux-pilot-badge">CSS</span>
+                                </div>
+
+                                <div class="hstack gap-2 portfolio">
+                                    <img src="images/green-checkmark-fill.svg" alt="green-checkmark-fill">
+                                    <span>Portfolio Ready</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="orange-box">
+                                <div class="hstack gap-2 justify-content-center mb-2">
+                                    <img src="images/real-projects-box-icon.svg" alt="box-icon">
+                                    <span>Bonus Included</span>
+                                </div>
+                                <p>UX/UI + AI Design Tools</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section> 
+
+            <!-- SCHEDULE -->
+            <section id="schedule">
+                <div class="container">
+                    <h2>Schedule</h2>
+
+                    <div class="white-box">
+                        <div class="row g-4">
+                            <div class="col-12 col-md-4">
+                                <div class="card">
+                                    <img src="images/schedule-icon-1.png" alt="schedule-icon-1">
+                                    <p>Days</p>
+                                    <h6 class="days">Tuesday & Thursday</h6>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-4">
+                                <div class="card">
+                                    <img src="images/schedule-icon-2.png" alt="schedule-icon-2">
+                                    <p>Time</p>
+                                    <h6 class="time">18:00 – 20:00</h6>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-4">
+                                <div class="card">
+                                    <img src="images/schedule-icon-3.png" alt="schedule-icon-3">
+                                    <p>Format</p>
+                                    <h6 class="live">Live, Instructor-Led</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- INSTRUCTOR -->
+            <section id="instructor">
+                <div class="container">
+                    <h2>Meet Your Instructor</h2>
+
+                    <div class="blue-box">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-4">
+                                <div class="left-side">
+                                    <img src="images/instructor.png" alt="instructor">
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-8">
+                                <div class="right-side">
+                                    <h4>Albin Qestaj</h4>
+                                    <h6>Front-End Developer & Programming Instructor</h6>
+                                    <p>
+                                        Experienced developer with a passion for teaching. 
+                                        Specializes in modern front-end technologies and AI integration. 
+                                        Committed to helping students build practical skills and launch successful careers.
+                                    </p>
+
+                                    <div class="d-flex flex-column flex-md-row gap-3">
+                                        <div class="hstack gap-2">
+                                            <img src="images/instructor-code-icon.svg" alt="code-icon">
+                                            <span>10+ Years Experience</span>
+                                        </div>
+
+                                        <div class="hstack gap-2">
+                                            <img src="images/instructor-hat-icon.svg" alt="hat-icon">
+                                            <span>80+ Students Taught</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CERTIFICATE -->
+            <section id="certificate">
+                <div class="container certificate-inner">
+                    <img src="images/certificate-icon.png" alt="certificate-icon">
+                    <h3>US Certificate in Front-End Development + AI</h3>
+                    <p>Issued upon successful completion of the program</p>
+
+                    <div class="white-box">
+                        <div class="yellow-border-box">
+                            <h6>Official Accredited Certificate</h6>
+                            <span>Recognized by US Standards</span>
+                        </div>
+                    </div>
+                </div>
+            </section> 
+
+            <!-- TUITION -->
+            <section id="tuition">
+                <div class="container">
+                    <div class="intro">
+                        <h2>Tuition</h2>
+                        <p>Flexible payment options available</p>
+                    </div>
+
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <div class="card blue-card">
+                                <span class="blue-text">MONTHLY PAYMENT</span>
+                                <h4>75 EUR</h4>
+
+                                <div class="white-box">
+                                    <div class="hstack justify-content-between">
+                                        <span class="left-text">Duration:</span>
+                                        <span class="right-text">10 months</span>
+                                    </div>
+
+                                    <div class="hstack justify-content-between">
+                                        <span class="left-text">Total:</span>
+                                        <span class="right-text">750 EUR</span>
+                                    </div>
+                                </div>
+
+                                <div class="details-container">
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Easy monthly installments</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>No upfront cost</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Flexible payment plan</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <div class="card green-card">
+                                <span class="badge">BEST VALUE</span>
+                                <span class="green-text">ONE-TIME PAYMENT</span>
+                                <h4>750 EUR</h4>
+
+                                <div class="white-box">
+                                    <div class="hstack justify-content-between">
+                                        <span class="left-text">Pay once:</span>
+                                        <span class="right-text">750 EUR</span>
+                                    </div>
+
+                                    <div class="hstack justify-content-between">
+                                        <span class="left-text">You save:</span>
+                                        <span class="right-green-text">Peace of mind</span>
+                                    </div>
+                                </div>
+
+                                <div class="details-container">
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Single payment</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>No monthly bills</p>
+                                    </div>
+
+                                    <div class="hstack gap-2">
+                                        <img src="images/green-checkmark.svg" alt="green-checkmark">
+                                        <p>Immediate access</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WHO THIS IS FOR -->
+            <section id="whoThis">
+                <div class="container">
+                    <h2>Who This Course is For</h2>
+
+                    <div class="row g-4">
+                        <div class="col-12 col-md-2 offset-md-1">
+                            <div class="card">
+                                <img src="images/who-this-icon-1.png" alt="icon-1">
+                                <p>Beginners</p>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-2">
+                            <div class="card">
+                                <img src="images/who-this-icon-2.png" alt="icon-2">
+                                <p>Career Switchers</p>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-2">
+                            <div class="card">
+                                <img src="images/who-this-icon-3.png" alt="icon-3">
+                                <p>Designers</p>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-2">
+                            <div class="card">
+                                <img src="images/who-this-icon-4.png" alt="icon-4">
+                                <p>Freelancers</p>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-2">
+                            <div class="card">
+                                <img src="images/who-this-icon-5.png" alt="icon-5">
+                                <p>Entrepreneurs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section> 
+
+            <!-- SIGN UP -->
+            <section id="signUp">
+                <div class="container sign-up-inner">
+                    <div class="hstack gap-2 final-call-text">
+                        <img src="images/sign-up-danger-icon.svg" alt="danger-icon">
+                        <span>FINAL CALL — Only 5 Spots Available</span>
+                    </div>
+
+                    <h2>Sign Up Now</h2>
+                    <p class="secure-text">Secure Your Seat for January 6, 2026</p>
+
+                    <button class="hstack gap-2 justify-content-center" data-bs-toggle="modal" data-bs-target="#signUpModal">
+                        <img src="images/sign-up-rocket-icon.svg" alt="rocket-icon">
+                        <span>Enroll Now</span>
+                    </button>
+
+                    <p class="join-text">Join hundreds of successful graduates</p>
+                </div>
+            </section> 
+
+        </main>
+
+        <footer>
+            <section class="footer">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12 col-lg-2">
+                            <div class="vstack gap-3">
+                                <div>
+                                    <a href="https://creativehubkos.com">
+                                        <img src="images/footer-logo.png" alt="logo">
+                                    </a>
+                                    <p class="mt-3 careers-text">Successful careers <span>made possible.</span></p>
+                                </div>
+    
+                                <div class="social-media d-none d-md-block">
+                                    <p class="social-media-text">Follow us on Social Media</p>
+                                    <div class="hstack gap-1">
+                                        <a href="https://www.facebook.com/creativehubkosovo">
+                                            <img src="images/facebook-logo.png" alt="facebook">
+                                        </a>
+    
+                                        <a href="https://www.instagram.com/creativehubkosovo/">
+                                            <img src="images/instagram-logo.png" alt="instagram">
+                                        </a>
+    
+                                        <a href="https://www.linkedin.com/school/creativehubkosovo/">
+                                            <img src="images/linkenin-logo.png" alt="linkedin">
+                                        </a>
+    
+                                        <a href="https://www.tiktok.com/@_creativehubkosovo?_t=8rCMUUZqaoy&_r=1 ">
+                                            <img src="images/tic-tok-logo.png" alt="tic-tok-logo">
+                                        </a>
+    
+                                        <a href="https://www.youtube.com/@creativehubkosovo6452">
+                                            <img src="images/youtube-logo.png" alt="youtube">
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="col-12 col-lg-2">
+                            <div class="vstack gap-0 gap-md-1 mt-4 mt-lg-0">
+                                <h3>Academies</h3>
+    
+                                <a href="https://creativehubkos.com/digital-marketing/">
+                                    <p>Digital Marketing + AI</p>
+                                </a>
+    
+                                <a href="https://creativehubkos.com/data-science/">
+                                    <p>Data Science & Analytics</p>
+                                </a>
+    
+                                <a href="https://creativehubkos.com/front-end/">
+                                    <p>Front-end Development + AI</p>
+                                </a>
+    
+                                <a href="https://creativehubkos.com/hr/">
+                                    <p>Human Resources + AI </p>
+                                </a>
+
+                                <a href="https://creativehubkos.com/project-management/">
+                                    <p>AI-Powered Project Management</p>
+                                </a>
+
+                                <a href="https://creativehubkos.com/ai-business/">
+                                    <p>AI for Business</p>
+                                </a> 
+
+                                <a href="https://creativehubkos.com/full-stack/">
+                                    <p>FullStack Development + AI</p>
+                                </a>
+                                            
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-2">
+
+                            <div class="vstack gap-1">
+                                <h3>Courses</h3>
+
+                                <a href="https://creativehubkos.com/frontend-course/" class="active">
+                                    <p>Front-End Course</p>
+                                </a>
+
+                                <a href="https://creativehubkos.com/react-course/">
+                                    <p>React Course</p>
+                                </a>
+                            </div>
+
+                            <div class="vstack gap-1 mt-3">
+                                <h3>Summer Programs</h3>
+    
+                                <a href="https://creativehubkos.com/business-analytics-course/"> 
+                                    <p>US Certified  Business Analytics Course</p>
+                                </a>
+    
+                                <a href="https://creativehubkos.com/recruitment-course/">
+                                    <p>US Certified  Recruitment Course</p>
+                                </a> 
+                            </div>
+                        </div>
+    
+                        <div class="col-12 col-lg-2">
+                            <div class="vstack gap-0 gap-md-1 mt-4 mt-sm-0">
+                                <h3>Campuses</h3>
+    
+                                <a href="https://creativehubkos.com">
+                                    <p>Creative Hub Kosovo</p>
+                                </a>
+    
+                                <a href="https://creativehubmiami.com">
+                                    <p>Creative Hub Miami</p>
+                                </a>
+    
+                                <a href="https://creativehub.mk">
+                                    <p>Creative Hub Macedonia</p>
+                                </a>
+                            </div>
+                        </div>
+    
+                        <div class="col-12 col-lg-2">
+                            <div class="vstack gap-0 gap-md-1 mt-4 mt-sm-0">
+                                <h3>Job Placement Resources</h3>
+    
+                                <a href="https://creativehubkos.com/tech-job/">
+                                    <p>Tech Job Fair</p>
+                                </a>
+
+                                <a href="https://creativehubkos.com/tech-community/">
+                                    <p>Tech Community</p>
+                                </a>
+    
+                                <a href="e-books/AL DM eBook 0807.pdf">
+                                    <p>Technical Interview Questions Digital Marketing</p>
+                                </a>
+    
+                                <a href="e-books/1-eBook-Human-Resources-Academy.pdf">
+                                    <p>Technical Interview Questions Human Resources</p>
+                                </a>
+    
+                                <a href="e-books/1-eBook-FrontEnd-Academy.pdf">
+                                    <p>Technical Interview Questions Frontend Development</p>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-lg-2">
+                            <div class="vstack gap-0 gap-md-1 mt-4 mt-sm-0">
+                                <h3>AI Conference</h3>
+
+                                <a href="https://creativehubkos.com/ai-conference/">
+                                    <p>Expand to US + AI Conference</p>
+                                </a>
+
+                                <a href="https://creativehubkos.com/ai-executive-workshop/">
+                                    <p>AI Executive Workshop</p>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- MOBILE -->
+                        <div class="col-12 d-block d-md-none">
+                            <div class="social-media mt-5">
+                                <div class="hstack gap-5">
+                                    <a href="https://www.facebook.com/creativehubkosovo">
+                                        <img src="images/facebook-logo.png" alt="facebook">
+                                    </a>
+
+                                    <a href="https://www.instagram.com/creativehubkosovo/">
+                                        <img src="images/instagram-logo.png" alt="instagram">
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/school/creativehubkosovo/">
+                                        <img src="images/linkenin-logo.png" alt="linkedin">
+                                    </a>
+
+                                    <a href="https://www.tiktok.com/@_creativehubkosovo?_t=8rCMUUZqaoy&_r=1 ">
+                                        <img src="images/tic-tok-logo.png" alt="tic-tok-logo">
+                                    </a>
+
+                                    <a href="https://www.youtube.com/@creativehubkosovo6452">
+                                        <img src="images/youtube-logo.png" alt="youtube">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+            
+            <section class="subfooter">
+                <span>
+                    © Copyright 2025 Creative Hub | Skopje / Pristina / Miami | contact@creativehubkos.com / +383 49 334 437
+                </span>
+            </section>
+        </footer>
+        
+    </body>
+        <script src="scripts/main.js"></script>
+        <script src="scripts/bootstrap.bundle.min.js"></script>
+ </html>

@@ -1,0 +1,234 @@
+
+
+@media (max-width: 435px) {
+    html, body {
+        overflow-x: hidden !important;
+    }
+
+    .spots {
+        display: none !important;
+    }
+
+    & .nav {
+        padding: 0 !important;
+        margin-top: 0 !important;
+        background-color: white !important;
+    }
+
+    & .nav-item{
+        text-align: center !important;
+    }
+
+    #hero{
+        padding: 25% 5% 5% 5%;
+        
+         & .left-side{
+
+            & h1{
+                font-size: 32px;
+            }
+
+            & h5{
+                font-size: 18px;
+            }
+
+            & p{
+                font-size: 16px;
+            }
+
+            & a{
+                text-align: center;
+            }
+        }
+    }
+
+    #careers{
+        & p{
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 0;
+        }
+    }
+
+    #programOverview{
+        & .intro{
+            margin-bottom: 3%;
+
+            & h2{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+                width: 100%;
+            }
+        }
+    }
+
+    #programModules{
+        & .intro{
+            margin-bottom: 3%;
+
+            & h2{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+            }
+        }
+
+
+        & .blue-box{
+            padding: 3%;
+
+            & span{
+                font-size: 16px;
+            }
+        }
+    }
+
+    #realProjects{
+        padding: 5% 0;
+
+        & .intro{
+            margin-bottom: 3%;
+
+            & h2{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+                width: 100%;
+            }
+        }
+
+        & .card{
+            & .badge{
+                padding:  2% 3%;
+            }
+        }
+
+        & .orange-box{
+            & span{
+                font-size: 24px;
+            }
+
+            & p{
+                font-size: 18px;
+            }
+        }
+    }
+
+    #schedule{
+
+        & h2{
+            font-size: 28px;
+            margin-bottom: 3%;
+        }
+
+        .white-box{
+            width: 100%;
+            padding: 5%;
+
+        }
+    }
+
+    #instructor{
+
+        & h2{
+            font-size: 28px;
+            margin-bottom: 3%;
+        }
+
+        & .blue-box{
+            width: 100%;
+            padding: 5%;
+
+            & .right-side{
+
+                & h4{
+                    font-size: 28px;
+                    text-align: center;
+                }
+
+                & h6{
+                    font-size: 20px;
+                    text-align: center;
+                }
+            }
+        }
+    }
+
+    #certificate{
+
+        & .certificate-inner{
+
+            & h3{
+                font-size: 28px;
+                text-align: center;
+            }
+
+            & p{
+                font-size: 20px;
+                text-align: center;
+            }
+
+            & .white-box{
+                padding: 5%;
+                width: fit-content;
+
+            }
+        }
+    }
+
+    #tuition{
+        & .intro{
+            margin-bottom: 0%;
+
+            & h2{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+            }
+        }
+
+        & .row{
+            width: 100%;
+
+        }
+    }
+
+    #whoThis{
+        & h2{
+            font-size: 28px;
+        }
+
+    }
+
+    #signUp{
+        & .sign-up-inner{
+            & h2{
+                font-size: 30px;
+            }
+
+            & .secure-text{
+                font-size: 18px;
+            }
+
+            & button{
+                padding: 3%;
+                font-size: 18px;
+                width: 100%;
+            }
+
+            & .join-text{
+                font-size: 16px;
+            }
+        }
+    }
+}
+   
